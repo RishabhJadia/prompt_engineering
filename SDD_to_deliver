@@ -1,0 +1,50 @@
+Usually, understanding a complex data model takes a good 30–40 minutes…
+(pause, slight smile)
+today, I’ll try to reduce that to a few seconds—with the help of an agent. 😄
+
+This agent is all about generating spec from a data model.
+So here, the data model becomes our single source of truth.
+
+Now… let me show our data model first.
+This data model is a bit complex…
+and honestly, for a human to fully understand it…
+it might take around 30 to 50 minutes—or even more.
+
+And this is where the real beauty of the agent comes in. (emphasize)
+
+So now, I’ll walk you through… step by step…
+what we did… and how we asked the agent to generate the specs.
+
+First, I started with key points written in natural language… (slight pause)
+along with this also incorporated approved API guideline principles to ensure consistency and best practices.
+
+
+One key instruction we added was this—
+the agent must refer to Copilot instruction documentation
+and generate a modular directory structure…
+like prompts, skills, agents, instructions, and more.
+
+Now, based on this input… the agent generated the initial structure.
+
+After that, I refined it further to make it more modular.
+Why? (pause, look at audience)
+
+
+Because if the structure is not clean…
+the agent can become bloated and confused.
+
+But when instructions are clear…
+the agent performs really well.
+
+Each directory here has its own significance…
+
+let me show you a quick example. with some prompt
+
+
+…the agent understands the intent…
+and starts working step by step.
+
+
+(final pause, slow and confident)
+This is not just automation… this is a shift towards spec-driven development powered by agents.
+
