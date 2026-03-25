@@ -48,3 +48,10 @@ and starts working step by step.
 (final pause, slow and confident)
 This is not just automation… this is a shift towards spec-driven development powered by agents.
 
+----------------------------------------
+"We’ve developed a language-agnostic Temporal Agent that simplifies workflow creation. 
+Although time doesn't allow for a live demo today, the full implementation is available in our repository under the go/temporal-agent. 
+I encourage you to clone it, connect it to sandbox, and ask the agent to build a workflow based on your specific requirements. 
+Give it a try and share your feedback—your input will help us make it even smarter."
+
+
